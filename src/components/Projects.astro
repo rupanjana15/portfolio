@@ -20,10 +20,10 @@ const formatCategory = (category: string) =>
 
 <section id="projects" class="section">
   <SectionHeading eyebrow="Selected work" title="Built to solve real problems." />
-  <div class="filter-bar" aria-label="Project filters">
-    <button class="filter-btn active" type="button" data-filter="all">All work</button>
+  <div class="filter-bar" role="group" aria-label="Project filters">
+    <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All work</button>
     {categories.map((category) => (
-      <button class="filter-btn" type="button" data-filter={category}>
+      <button class="filter-btn" type="button" data-filter={category} aria-pressed="false">
         {formatCategory(category)}
       </button>
     ))}
