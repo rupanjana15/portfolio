@@ -60,6 +60,9 @@
             "additionalProperties": false
           }
         },
+        "play": {
+          "type": "string"
+        },
         "$schema": {
           "type": "string"
         }

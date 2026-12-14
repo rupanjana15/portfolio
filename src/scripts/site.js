@@ -269,11 +269,12 @@ copyEmail?.addEventListener("click", async () => {
     await navigator.clipboard.writeText("rupp1510@gmail.com");
     copyEmail.innerHTML = '<i class="fa-solid fa-check"></i> Copied';
   } catch {
-    copyEmail.innerHTML = '<i class="fa-solid fa-check"></i> Email ready';
+    // Clipboard access can be denied (insecure context, permissions); don't claim success.
+    copyEmail.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Copy failed, use the email link';
   }
   setTimeout(() => {
     copyEmail.innerHTML = originalText;
-  }, 1600);
+  }, 2400);
 });
 
 backToTop?.addEventListener("click", () => {
